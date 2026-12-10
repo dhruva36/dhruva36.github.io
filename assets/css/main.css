@@ -23,6 +23,7 @@ img{max-width:100%;height:auto;display:block}
 .hikes{display:flex;flex-direction:column;gap:40px}
 .hike{margin:0;display:flex;flex-direction:column;gap:10px}
 .hike img{width:100%;height:auto;display:block}
+.hike img.bowen-lookout{aspect-ratio:4/3;object-fit:cover;object-position:center bottom}
 .hike figcaption{font-size:16px;text-align:center}
 
 
