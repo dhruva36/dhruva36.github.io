@@ -20,7 +20,6 @@ img{max-width:100%;height:auto;display:block}
 .contact a{white-space:nowrap}
 
 /* Hiking */
-.hiking-section{margin-top:56px;scroll-margin-top:24px}
 .hikes{display:flex;flex-direction:column;gap:40px}
 .hike{margin:0;display:flex;flex-direction:column;gap:10px}
 .hike img{width:100%;height:auto;display:block}
