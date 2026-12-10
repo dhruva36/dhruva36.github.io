@@ -16,8 +16,11 @@ img{max-width:100%;height:auto;display:block}
 
 /* Page headings */
 .page-title{font-size:21px;font-weight:700;line-height:1.3;margin:0 0 24px}
+.contact{text-align:left;hyphens:none;-webkit-hyphens:none}
+.contact a{white-space:nowrap}
 
 /* Hiking */
+.hiking-section{margin-top:56px;scroll-margin-top:24px}
 .hikes{display:flex;flex-direction:column;gap:40px}
 .hike{margin:0;display:flex;flex-direction:column;gap:10px}
 .hike img{width:100%;height:auto;display:block}
